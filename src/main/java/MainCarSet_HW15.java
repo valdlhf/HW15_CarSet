@@ -32,6 +32,8 @@ public class MainCarSet_HW15 {
         lset.add(c8);
         lset.add(c9);
         lset.add(c10);
+        lset.add(c11);
+        lset.add(c12);
 
         printCarSet(lset);
 
@@ -46,6 +48,8 @@ public class MainCarSet_HW15 {
         hset.add(c8);
         hset.add(c9);
         hset.add(c10);
+        hset.add(c11);
+        hset.add(c12);
 
         printCarSet(hset);
 
@@ -60,6 +64,8 @@ public class MainCarSet_HW15 {
         tset.add(c8);
         tset.add(c9);
         tset.add(c10);
+        tset.add(c11);
+        tset.add(c12);
 
         printCarSet(tset);
 
